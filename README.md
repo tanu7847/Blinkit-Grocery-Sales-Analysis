@@ -31,4 +31,4 @@ This project analyzes Blinkit grocery sales data to identify sales trends, produ
 The project uses data analysis and visualization to understand grocery sales performance and support business decision-making.
 
 ## Author
-Your Name
+Tanuja
